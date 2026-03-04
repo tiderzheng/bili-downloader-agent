@@ -1,0 +1,4 @@
+interface:
+  display_name: "Bili23 Downloader Agent / Bili23 下载代理"
+  short_description: "Bilibili media download CLI workflow / B站媒体下载命令行流程"
+  default_prompt: "Parse Bilibili URL, choose episode scope and quality, then run downloader for media and extra assets. 解析 B 站链接，选择分集与质量后执行下载。"
