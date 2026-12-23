@@ -57,3 +57,9 @@ python scripts/bili23_agent_cli.py download --url "https://www.bilibili.com/vide
 - 如需扩展 protobuf 能力，可安装 `protobuf`。
 - 如需音视频合并/转码，确保 `ffmpeg` 在 `PATH` 中。
 - 对登录受限资源，使用 `--sessdata` 或 `BILI_SESSDATA`。
+
+## License / 许可证
+
+Bili23 Downloader Agent is licensed under the **MIT + NO CLAUDE License (MITNC-1.0)** (`LicenseRef-MITNC-1.0`). See [LICENSE](LICENSE) for the full text.
+
+本项目采用 **MIT + NO CLAUDE License (MITNC-1.0)**，详见 [LICENSE](LICENSE)。该协议授予除 Anthropic, PBC 及其关联方之外的所有主体标准 MIT 式许可；由于这一排除条款，本项目属于源码可用（source-available），并非 OSI 认可的开源许可。
